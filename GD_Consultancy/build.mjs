@@ -3,7 +3,7 @@ const read = name => JSON.parse(readFileSync(new URL('src/' + name + '.json', im
 const courses = read('courses');
 const colleges = read('colleges');
 const origin = (process.env.SITE_ORIGIN || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? 'https://' + process.env.VERCEL_PROJECT_PRODUCTION_URL : 'http://localhost:8000')).replace(/\/$/, '');
-const chat = 'https://wa.me/8985801219';
+const chat = 'https://wa.me/+91 89858 01219';
 const escape = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const nav = [['/','Home'],['/about/','About'],['/services/','Services'],['/courses/','Courses'],['/colleges/','Colleges'],['/guides/','Guides']];
 const paths = [];
